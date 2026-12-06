@@ -1,0 +1,683 @@
+{
+ "game": "apex",
+ "patch": "シーズン31「Cipher」",
+ "patchDate": "2026-11-03",
+ "updated": "2026-12-06",
+ "health": 100,
+ "armors": [
+  {
+   "id": "none",
+   "label": "なし",
+   "shield": 0,
+   "color": "#8f879c"
+  },
+  {
+   "id": "white",
+   "label": "白",
+   "shield": 50,
+   "color": "#ecebf0"
+  },
+  {
+   "id": "blue",
+   "label": "青",
+   "shield": 75,
+   "color": "#3d9bff"
+  },
+  {
+   "id": "purple",
+   "label": "紫",
+   "shield": 100,
+   "color": "#b06cff"
+  },
+  {
+   "id": "red",
+   "label": "赤",
+   "shield": 125,
+   "color": "#ff4a5a"
+  }
+ ],
+ "ammo": {
+  "light": [
+   "ライト",
+   "#e39a3b"
+  ],
+  "heavy": [
+   "ヘビー",
+   "#35b89c"
+  ],
+  "energy": [
+   "エネルギー",
+   "#a9c934"
+  ],
+  "sniper": [
+   "スナイパー",
+   "#6f8cff"
+  ],
+  "shotgun": [
+   "ショットガン",
+   "#e0503a"
+  ]
+ },
+ "sources": [
+  {
+   "id": "ea",
+   "name": "EA公式パッチノート（シーズン31 Cipher）",
+   "url": "https://www.ea.com/games/apex-legends/news/cipher-patch-notes"
+  },
+  {
+   "id": "wiki",
+   "name": "Apex Legends Wiki（wiki.gg）",
+   "url": "https://apexlegends.wiki.gg/wiki/Weapon"
+  },
+  {
+   "id": "aso",
+   "name": "apexseasons.online 武器データ",
+   "url": "https://apexseasons.online/tools/weapon-stats/"
+  },
+  {
+   "id": "nb",
+   "name": "neuralboost.gg 武器一覧（シーズン30）",
+   "url": "https://neuralboost.gg/blog/apex-legends-weapons-every-gun-damage-fire-rate-ammo-and-attachments"
+  },
+  {
+   "id": "ss",
+   "name": "senseos.gg シーズン31武器まとめ",
+   "url": "https://senseos.gg/guides/apex-legends/weapons-tier-list/"
+  },
+  {
+   "id": "ah",
+   "name": "allthings.how シーズン30武器変更",
+   "url": "https://allthings.how/apex-legends-season-30-every-weapon-change-in-the-marked-update/"
+  }
+ ],
+ "statusHelp": {
+  "ok": "胴体ダメージ・連射速度・マガジンが2か所以上で一致",
+  "pending": "1か所でしか確認できていない数値がある",
+  "conflict": "サイトによって数値が食い違っている"
+ },
+ "weapons": [
+  {
+   "id": "havoc",
+   "name": "ハボック",
+   "cls": "AR",
+   "ammo": "energy",
+   "body": 18,
+   "head": 32,
+   "rpm": 672,
+   "mag": 20,
+   "status": "ok",
+   "unverified": [
+    "head"
+   ],
+   "note": "最初の1発の前に約0.42秒のチャージあり（キルタイムには含めていません）",
+   "src": [
+    "wiki",
+    "nb",
+    "aso"
+   ]
+  },
+  {
+   "id": "flatline",
+   "name": "フラットライン",
+   "cls": "AR",
+   "ammo": "heavy",
+   "body": 18,
+   "head": 32,
+   "rpm": 600,
+   "mag": 20,
+   "status": "pending",
+   "unverified": [
+    "head",
+    "mag"
+   ],
+   "note": "マガジンがWikiは19発、別サイトは20発",
+   "src": [
+    "wiki",
+    "nb",
+    "aso"
+   ]
+  },
+  {
+   "id": "hemlok",
+   "name": "ヘムロック",
+   "cls": "AR",
+   "ammo": "heavy",
+   "body": 21,
+   "head": 29,
+   "rpm": 475,
+   "mag": 18,
+   "status": "conflict",
+   "unverified": [
+    "rpm",
+    "mag"
+   ],
+   "note": "ダメージ（胴21・頭29）は公式で確認。連射速度がサイトにより365〜475、マガジンも食い違い（3点バースト）",
+   "src": [
+    "ea",
+    "ss",
+    "wiki",
+    "aso"
+   ]
+  },
+  {
+   "id": "r301",
+   "name": "R-301",
+   "cls": "AR",
+   "ammo": "light",
+   "body": 13,
+   "head": 23,
+   "rpm": 810,
+   "mag": 21,
+   "status": "conflict",
+   "unverified": [
+    "body",
+    "head",
+    "mag"
+   ],
+   "note": "胴体ダメージが13と15、マガジンが18と21でサイトにより食い違い",
+   "src": [
+    "wiki",
+    "nb",
+    "aso"
+   ]
+  },
+  {
+   "id": "nemesis",
+   "name": "ネメシス",
+   "cls": "AR",
+   "ammo": "energy",
+   "body": 16,
+   "head": 28,
+   "rpm": 582,
+   "mag": 20,
+   "status": "conflict",
+   "unverified": [
+    "head",
+    "rpm"
+   ],
+   "note": "4点バースト。連射速度が582と504で食い違い（チャージで速くなるため測り方の差の可能性）",
+   "src": [
+    "wiki",
+    "nb",
+    "aso"
+   ]
+  },
+  {
+   "id": "alternator",
+   "name": "オルタネーター",
+   "cls": "SMG",
+   "ammo": "light",
+   "body": 18,
+   "head": null,
+   "rpm": 600,
+   "mag": 18,
+   "status": "ok",
+   "unverified": [
+    "head"
+   ],
+   "note": "シーズン30でダメージ19→18、マガジン20→18（公式）。頭のダメージは未確認",
+   "src": [
+    "ah",
+    "ss",
+    "aso"
+   ]
+  },
+  {
+   "id": "prowler",
+   "name": "プラウラー",
+   "cls": "SMG",
+   "ammo": "heavy",
+   "body": 15,
+   "head": 23,
+   "rpm": 579,
+   "mag": 20,
+   "status": "conflict",
+   "unverified": [
+    "body",
+    "rpm"
+   ],
+   "note": "5点バースト。連射速度が579と714、胴体ダメージも食い違い",
+   "src": [
+    "wiki",
+    "aso"
+   ]
+  },
+  {
+   "id": "r99",
+   "name": "R-99",
+   "cls": "SMG",
+   "ammo": "light",
+   "body": 12,
+   "head": 15,
+   "rpm": 1080,
+   "mag": 18,
+   "status": "ok",
+   "unverified": [
+    "head"
+   ],
+   "note": "シーズン30でダメージ13→12（公式）",
+   "src": [
+    "ah",
+    "nb",
+    "aso"
+   ]
+  },
+  {
+   "id": "volt",
+   "name": "ボルト",
+   "cls": "SMG",
+   "ammo": "energy",
+   "body": 15,
+   "head": 19,
+   "rpm": 720,
+   "mag": 19,
+   "status": "conflict",
+   "unverified": [
+    "body",
+    "mag"
+   ],
+   "note": "胴体ダメージかマガジンがサイトにより食い違い",
+   "src": [
+    "wiki",
+    "aso"
+   ]
+  },
+  {
+   "id": "car",
+   "name": "C.A.R.",
+   "cls": "SMG",
+   "ammo": "heavy",
+   "body": 12,
+   "head": 15,
+   "rpm": 930,
+   "mag": 19,
+   "status": "conflict",
+   "unverified": [
+    "body",
+    "mag"
+   ],
+   "note": "ライト弾も使える。胴体ダメージかマガジンがサイトにより食い違い",
+   "src": [
+    "wiki",
+    "aso"
+   ]
+  },
+  {
+   "id": "lstar",
+   "name": "L-STAR",
+   "cls": "LMG",
+   "ammo": "energy",
+   "body": 19,
+   "head": null,
+   "rpm": 600,
+   "mag": 22,
+   "status": "ok",
+   "unverified": [
+    "head"
+   ],
+   "note": "シーズン31でダメージ21→19、オーバーヒートまで28→22発（公式）。頭のダメージは未確認",
+   "src": [
+    "ea",
+    "ss",
+    "aso"
+   ]
+  },
+  {
+   "id": "spitfire",
+   "name": "スピットファイア",
+   "cls": "LMG",
+   "ammo": "light",
+   "body": 18,
+   "head": 27,
+   "rpm": 540,
+   "mag": 35,
+   "status": "conflict",
+   "unverified": [
+    "body"
+   ],
+   "note": "胴体ダメージが18と21でサイトにより食い違い",
+   "src": [
+    "wiki",
+    "aso"
+   ]
+  },
+  {
+   "id": "rampage",
+   "name": "ランページ",
+   "cls": "LMG",
+   "ammo": "heavy",
+   "body": 26,
+   "head": 39,
+   "rpm": 300,
+   "mag": 28,
+   "status": "conflict",
+   "unverified": [
+    "body"
+   ],
+   "note": "胴体ダメージが26と29でサイトにより食い違い（テルミット充填前の値）",
+   "src": [
+    "wiki",
+    "aso"
+   ]
+  },
+  {
+   "id": "devotion",
+   "name": "ディヴォーション",
+   "cls": "LMG",
+   "ammo": "energy",
+   "body": 16,
+   "head": 24,
+   "rpm": 900,
+   "mag": 36,
+   "status": "conflict",
+   "unverified": [
+    "head",
+    "mag"
+   ],
+   "note": "連射は撃ち続けて約1.5秒後の最高速度。マガジンが36と48で食い違い",
+   "src": [
+    "wiki",
+    "aso"
+   ]
+  },
+  {
+   "id": "g7",
+   "name": "G7スカウト",
+   "cls": "マークスマン",
+   "ammo": "light",
+   "body": 33,
+   "head": 58,
+   "rpm": 246,
+   "mag": 10,
+   "status": "pending",
+   "unverified": [
+    "head",
+    "rpm"
+   ],
+   "note": "シーズン30でダメージ37→33、連射速度ダウン（公式）。連射速度は246と252で食い違い",
+   "src": [
+    "ah",
+    "nb",
+    "wiki",
+    "aso"
+   ]
+  },
+  {
+   "id": "triple",
+   "name": "トリプルテイク",
+   "cls": "マークスマン",
+   "ammo": "energy",
+   "body": 63,
+   "head": 111,
+   "rpm": 90,
+   "mag": 6,
+   "status": "conflict",
+   "unverified": [
+    "body",
+    "head",
+    "rpm"
+   ],
+   "note": "3発同時に当たった場合の合計。連射速度とダメージがサイトにより食い違い",
+   "src": [
+    "wiki",
+    "aso"
+   ]
+  },
+  {
+   "id": "3030",
+   "name": "30-30リピーター",
+   "cls": "マークスマン",
+   "ammo": "heavy",
+   "body": 51,
+   "head": null,
+   "rpm": 88,
+   "mag": 6,
+   "care": true,
+   "status": "conflict",
+   "unverified": [
+    "head",
+    "rpm",
+    "mag"
+   ],
+   "note": "シーズン30でケアパケ入り、ダメージ43→51（公式）。連射速度とマガジンが食い違い",
+   "src": [
+    "ah",
+    "nb",
+    "aso"
+   ]
+  },
+  {
+   "id": "charge",
+   "name": "チャージライフル",
+   "cls": "スナイパー",
+   "ammo": "sniper",
+   "body": 75,
+   "head": 150,
+   "rpm": 26,
+   "mag": 4,
+   "status": "conflict",
+   "unverified": [
+    "rpm",
+    "mag"
+   ],
+   "note": "200m以上では最大110ダメージ。連射速度とマガジンがサイトにより食い違い",
+   "src": [
+    "wiki",
+    "aso"
+   ]
+  },
+  {
+   "id": "longbow",
+   "name": "ロングボウ",
+   "cls": "スナイパー",
+   "ammo": "sniper",
+   "body": 55,
+   "head": 124,
+   "rpm": 78,
+   "mag": 6,
+   "status": "conflict",
+   "unverified": [
+    "body",
+    "head"
+   ],
+   "note": "胴体ダメージが55と60でサイトにより食い違い",
+   "src": [
+    "wiki",
+    "aso"
+   ]
+  },
+  {
+   "id": "sentinel",
+   "name": "センチネル",
+   "cls": "スナイパー",
+   "ammo": "sniper",
+   "body": 70,
+   "head": 140,
+   "rpm": 38,
+   "mag": 4,
+   "status": "ok",
+   "unverified": [
+    "head"
+   ],
+   "note": "シールドセルで強化すると胴88",
+   "src": [
+    "wiki",
+    "aso"
+   ]
+  },
+  {
+   "id": "kraber",
+   "name": "クレーバー",
+   "cls": "スナイパー",
+   "ammo": "sniper",
+   "body": 140,
+   "head": 280,
+   "rpm": 25,
+   "mag": 4,
+   "care": true,
+   "status": "conflict",
+   "unverified": [
+    "body",
+    "rpm"
+   ],
+   "note": "胴体ダメージ（140と150）と連射速度がサイトにより食い違い",
+   "src": [
+    "wiki",
+    "aso"
+   ]
+  },
+  {
+   "id": "eva8",
+   "name": "EVA-8",
+   "cls": "ショットガン",
+   "ammo": "shotgun",
+   "body": 56,
+   "head": 72,
+   "rpm": 193,
+   "mag": 8,
+   "status": "conflict",
+   "unverified": [
+    "head",
+    "rpm"
+   ],
+   "note": "8粒すべて当たった場合。連射速度が168と193で食い違い",
+   "src": [
+    "wiki",
+    "aso"
+   ]
+  },
+  {
+   "id": "peacekeeper",
+   "name": "ピースキーパー",
+   "cls": "ショットガン",
+   "ammo": "shotgun",
+   "body": 99,
+   "head": 126,
+   "rpm": 55,
+   "mag": 5,
+   "status": "pending",
+   "unverified": [
+    "head",
+    "rpm"
+   ],
+   "note": "9粒すべて当たった場合。シーズン31で連射速度アップ（公式は数値を出していない）",
+   "src": [
+    "ea",
+    "wiki",
+    "aso"
+   ]
+  },
+  {
+   "id": "mastiff",
+   "name": "マスティフ",
+   "cls": "ショットガン",
+   "ammo": "shotgun",
+   "body": 90,
+   "head": 114,
+   "rpm": 66,
+   "mag": 5,
+   "status": "conflict",
+   "unverified": [
+    "body",
+    "head",
+    "rpm"
+   ],
+   "note": "5粒すべて当たった場合。ダメージと連射速度がサイトにより食い違い",
+   "src": [
+    "wiki",
+    "aso"
+   ]
+  },
+  {
+   "id": "akimbomoz",
+   "name": "アキンボモザンビーク",
+   "cls": "ショットガン",
+   "ammo": "shotgun",
+   "body": 54,
+   "head": null,
+   "rpm": 186,
+   "mag": 10,
+   "care": true,
+   "status": "pending",
+   "unverified": [
+    "head",
+    "rpm",
+    "mag"
+   ],
+   "note": "3粒×18ダメージ（公式）。シーズン31でケアパケ入り",
+   "src": [
+    "ea",
+    "ss",
+    "aso"
+   ]
+  },
+  {
+   "id": "p2020",
+   "name": "P2020",
+   "cls": "ピストル",
+   "ammo": "light",
+   "body": 21,
+   "head": 32,
+   "rpm": 420,
+   "mag": 10,
+   "status": "conflict",
+   "unverified": [
+    "body",
+    "head",
+    "mag"
+   ],
+   "note": "胴体ダメージかマガジンがサイトにより食い違い",
+   "src": [
+    "wiki",
+    "aso"
+   ]
+  },
+  {
+   "id": "wingman",
+   "name": "ウィングマン（1丁）",
+   "cls": "ピストル",
+   "ammo": "heavy",
+   "body": 45,
+   "head": null,
+   "rpm": 168,
+   "mag": 6,
+   "status": "conflict",
+   "unverified": [
+    "head",
+    "rpm",
+    "mag"
+   ],
+   "note": "シーズン31でヘビー弾に変更、ダメージ50→45（公式）。1丁のときの頭の倍率・連射速度は未確認",
+   "src": [
+    "ea",
+    "ss",
+    "aso",
+    "wiki"
+   ]
+  },
+  {
+   "id": "akimbowing",
+   "name": "アキンボウィングマン",
+   "cls": "ピストル",
+   "ammo": "heavy",
+   "body": 45,
+   "head": 56,
+   "rpm": 168,
+   "mag": 12,
+   "status": "pending",
+   "unverified": [
+    "rpm"
+   ],
+   "note": "2丁持ちで頭の倍率1.25倍（56）、マガジン2倍（公式）。連射は1丁より少し速いが数値は未公表",
+   "src": [
+    "ea",
+    "ss"
+   ]
+  }
+ ],
+ "missing": [
+  "RE-45バースト：信頼できるダメージの数値が見つからないため未掲載",
+  "ボセックボウ：引き具合でダメージが変わるため未掲載"
+ ],
+ "pendingLog": []
+}
